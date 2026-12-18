@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "id": "jewishsurvival:shabbat_candles"
+    },
+    "title": {
+      "translate": "advancement.jewishsurvival.shabbat_candles.title"
+    },
+    "description": {
+      "translate": "advancement.jewishsurvival.shabbat_candles.desc"
+    },
+    "announce_to_chat": true,
+    "show_toast": true,
+    "frame": "task"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "jewishsurvival:root"
+}

@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "id": "jewishsurvival:matzah"
+    },
+    "title": {
+      "translate": "advancement.jewishsurvival.passover.title"
+    },
+    "description": {
+      "translate": "advancement.jewishsurvival.passover.desc"
+    },
+    "announce_to_chat": true,
+    "show_toast": true,
+    "frame": "goal"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "jewishsurvival:root"
+}

@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "id": "jewishsurvival:observance_journal"
+    },
+    "title": {
+      "translate": "advancement.jewishsurvival.devoted.title"
+    },
+    "description": {
+      "translate": "advancement.jewishsurvival.devoted.desc"
+    },
+    "announce_to_chat": true,
+    "show_toast": true,
+    "frame": "challenge"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "jewishsurvival:root"
+}

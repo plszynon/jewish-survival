@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:bone",
+    "minecraft:bone",
+    "minecraft:gold_nugget"
+  ],
+  "result": {
+    "id": "jewishsurvival:shofar",
+    "count": 1
+  }
+}

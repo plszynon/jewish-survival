@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:bread",
+    "minecraft:cake",
+    "minecraft:cookie",
+    "jewishsurvival:challah",
+    "jewishsurvival:sufganiyah",
+    "jewishsurvival:hamantaschen",
+    "jewishsurvival:cheesecake"
+  ]
+}

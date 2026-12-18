@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "jewishsurvival:block/shabbat_candles"
+    },
+    "lit=true": {
+      "model": "jewishsurvival:block/shabbat_candles_lit"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "food",
+  "ingredients": [
+    "jewishsurvival:cheese",
+    "jewishsurvival:cheese",
+    "minecraft:sugar",
+    "minecraft:egg",
+    "minecraft:wheat"
+  ],
+  "result": {
+    "id": "jewishsurvival:cheesecake",
+    "count": 1
+  }
+}

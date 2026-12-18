@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "id": "jewishsurvival:matzah"
+    },
+    "title": {
+      "translate": "advancement.jewishsurvival.kosher_meal.title"
+    },
+    "description": {
+      "translate": "advancement.jewishsurvival.kosher_meal.desc"
+    },
+    "announce_to_chat": true,
+    "show_toast": true,
+    "frame": "task"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "jewishsurvival:root"
+}

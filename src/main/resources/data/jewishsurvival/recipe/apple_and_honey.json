@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "food",
+  "ingredients": [
+    "minecraft:apple",
+    "minecraft:honey_bottle"
+  ],
+  "result": {
+    "id": "jewishsurvival:apple_and_honey",
+    "count": 1
+  }
+}

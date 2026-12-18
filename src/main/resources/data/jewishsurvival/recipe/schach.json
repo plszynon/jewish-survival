@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#minecraft:leaves",
+    "#minecraft:leaves",
+    "minecraft:stick",
+    "minecraft:stick"
+  ],
+  "result": {
+    "id": "jewishsurvival:schach",
+    "count": 2
+  }
+}

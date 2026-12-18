@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:milk_bucket",
+    "minecraft:cake",
+    "jewishsurvival:cheese",
+    "jewishsurvival:cheesecake"
+  ]
+}

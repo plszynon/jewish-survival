@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "id": "jewishsurvival:hamantaschen"
+    },
+    "title": {
+      "translate": "advancement.jewishsurvival.purim.title"
+    },
+    "description": {
+      "translate": "advancement.jewishsurvival.purim.desc"
+    },
+    "announce_to_chat": true,
+    "show_toast": true,
+    "frame": "goal"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "jewishsurvival:root"
+}

@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "id": "jewishsurvival:lulav_and_etrog"
+    },
+    "title": {
+      "translate": "advancement.jewishsurvival.sukkot.title"
+    },
+    "description": {
+      "translate": "advancement.jewishsurvival.sukkot.desc"
+    },
+    "announce_to_chat": true,
+    "show_toast": true,
+    "frame": "goal"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "jewishsurvival:root"
+}

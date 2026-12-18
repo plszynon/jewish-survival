@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "id": "jewishsurvival:apple_and_honey"
+    },
+    "title": {
+      "translate": "advancement.jewishsurvival.rosh_hashanah.title"
+    },
+    "description": {
+      "translate": "advancement.jewishsurvival.rosh_hashanah.desc"
+    },
+    "announce_to_chat": true,
+    "show_toast": true,
+    "frame": "goal"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "jewishsurvival:root"
+}

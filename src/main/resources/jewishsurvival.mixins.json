@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.plszynon.jewishsurvival.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["SlotMixin", "BlockItemMixin", "ItemStackMixin", "ConsumableMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

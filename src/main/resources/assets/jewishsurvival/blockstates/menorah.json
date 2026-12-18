@@ -1,0 +1,31 @@
+{
+  "variants": {
+    "nights=0": {
+      "model": "jewishsurvival:block/menorah"
+    },
+    "nights=1": {
+      "model": "jewishsurvival:block/menorah_lit"
+    },
+    "nights=2": {
+      "model": "jewishsurvival:block/menorah_lit"
+    },
+    "nights=3": {
+      "model": "jewishsurvival:block/menorah_lit"
+    },
+    "nights=4": {
+      "model": "jewishsurvival:block/menorah_lit"
+    },
+    "nights=5": {
+      "model": "jewishsurvival:block/menorah_lit"
+    },
+    "nights=6": {
+      "model": "jewishsurvival:block/menorah_lit"
+    },
+    "nights=7": {
+      "model": "jewishsurvival:block/menorah_lit"
+    },
+    "nights=8": {
+      "model": "jewishsurvival:block/menorah_lit"
+    }
+  }
+}

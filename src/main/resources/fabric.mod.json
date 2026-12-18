@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "jewishsurvival",
+  "version": "${version}",
+  "name": "Jewish Survival",
+  "description": "Survival mechanics inspired by Jewish traditions: Shabbat, kashrut, the Hebrew calendar and holidays. Every rule is configurable.",
+  "authors": ["plszynon"],
+  "license": "MIT",
+  "icon": "assets/jewishsurvival/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.plszynon.jewishsurvival.JewishSurvival"],
+    "client": ["dev.plszynon.jewishsurvival.client.JewishSurvivalClient"]
+  },
+  "mixins": ["jewishsurvival.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

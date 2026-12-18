@@ -1,0 +1,21 @@
+{
+  "display": {
+    "icon": {
+      "id": "jewishsurvival:observance_journal"
+    },
+    "title": {
+      "translate": "advancement.jewishsurvival.root.title"
+    },
+    "description": {
+      "translate": "advancement.jewishsurvival.root.desc"
+    },
+    "announce_to_chat": false,
+    "show_toast": false,
+    "background": "minecraft:textures/gui/advancements/backgrounds/stone.png"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

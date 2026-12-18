@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "id": "jewishsurvival:study_book"
+    },
+    "title": {
+      "translate": "advancement.jewishsurvival.shavuot.title"
+    },
+    "description": {
+      "translate": "advancement.jewishsurvival.shavuot.desc"
+    },
+    "announce_to_chat": true,
+    "show_toast": true,
+    "frame": "goal"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "jewishsurvival:root"
+}

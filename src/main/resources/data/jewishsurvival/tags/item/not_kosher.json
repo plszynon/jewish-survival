@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:porkchop",
+    "minecraft:cooked_porkchop",
+    "minecraft:rabbit",
+    "minecraft:cooked_rabbit",
+    "minecraft:rabbit_stew",
+    "minecraft:rotten_flesh",
+    "minecraft:spider_eye",
+    "minecraft:pufferfish",
+    "minecraft:tropical_fish"
+  ]
+}

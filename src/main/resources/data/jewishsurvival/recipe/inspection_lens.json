@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:glass_pane",
+    "minecraft:gold_nugget",
+    "minecraft:stick"
+  ],
+  "result": {
+    "id": "jewishsurvival:inspection_lens",
+    "count": 1
+  }
+}

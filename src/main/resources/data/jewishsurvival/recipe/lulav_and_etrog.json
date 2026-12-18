@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:bamboo",
+    "minecraft:bamboo",
+    "minecraft:oak_leaves",
+    "minecraft:glow_berries"
+  ],
+  "result": {
+    "id": "jewishsurvival:lulav_and_etrog",
+    "count": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:candle",
+    "minecraft:candle",
+    "minecraft:gold_nugget"
+  ],
+  "result": {
+    "id": "jewishsurvival:shabbat_candles",
+    "count": 1
+  }
+}

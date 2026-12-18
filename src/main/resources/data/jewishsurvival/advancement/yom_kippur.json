@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "id": "jewishsurvival:kiddush_cup"
+    },
+    "title": {
+      "translate": "advancement.jewishsurvival.yom_kippur.title"
+    },
+    "description": {
+      "translate": "advancement.jewishsurvival.yom_kippur.desc"
+    },
+    "announce_to_chat": true,
+    "show_toast": true,
+    "frame": "goal"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "jewishsurvival:root"
+}

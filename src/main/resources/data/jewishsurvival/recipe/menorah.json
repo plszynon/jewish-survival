@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CCC",
+    "CGC",
+    "GGG"
+  ],
+  "key": {
+    "C": "minecraft:candle",
+    "G": "minecraft:copper_ingot"
+  },
+  "result": {
+    "id": "jewishsurvival:menorah",
+    "count": 1
+  }
+}
